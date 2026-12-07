@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy · 개인정보처리방침 — SnapRun</title>
+  <meta
+    name="description"
+    content="SnapRun (com.windyflow.snaprun) Privacy Policy and Android permission disclosure (Effective Date: 2026-12-08)."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --ground: #faf7fd;
+      --bench: #f1ebf8;
+      --plate: #ffffff;
+      --ink: #16131d;
+      --muted: #524b60;
+      --line: #dfd7ec;
+      --accent: #5b3f96;
+      --accent-tint: #efe8fb;
+      --sans: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+      --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--ground); color: var(--ink); }
+    body {
+      margin: 0; background: var(--ground); color: var(--ink);
+      font-family: var(--sans); font-size: 16px; line-height: 1.75;
+      word-break: keep-all; overflow-wrap: break-word;
+      -webkit-font-smoothing: antialiased;
+    }
+    code, .mono { font-family: var(--mono); font-size: 0.875em; }
+    code {
+      background: var(--bench); border: 1px solid var(--line);
+      padding: 1px 6px; border-radius: 4px;
+    }
+    .topbar {
+      position: sticky; top: 0; z-index: 20;
+      background: var(--ground); border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner {
+      max-width: 920px; margin: 0 auto; padding: 0 24px; min-height: 60px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      text-decoration: none; color: var(--ink); font-weight: 800; font-size: 16px;
+    }
+    .brand-badge {
+      width: 28px; height: 28px; border-radius: 7px;
+      background: linear-gradient(135deg, #674ba0, #3a2468);
+      display: inline-flex; align-items: center; justify-content: center; color: #fff; font-size: 15px;
+    }
+    .nav { display: flex; gap: 16px; font-size: 14px; font-weight: 500; }
+    .nav a { color: var(--muted); text-decoration: none; }
+    .nav a:hover, .nav a[aria-current="page"] { color: var(--accent); font-weight: 700; }
+    main { max-width: 920px; margin: 32px auto 64px; padding: 0 24px; }
+    .card {
+      background: var(--plate); border: 1px solid var(--line);
+      border-radius: 14px; padding: 36px 40px; margin-bottom: 28px;
+    }
+    .header { padding-bottom: 20px; border-bottom: 2px solid var(--ink); margin-bottom: 24px; }
+    h1 { margin: 0; font-size: 28px; font-weight: 800; letter-spacing: -0.02em; }
+    .meta {
+      margin-top: 10px; display: flex; flex-wrap: wrap; gap: 8px 20px;
+      font-family: var(--mono); font-size: 12.5px; color: var(--muted);
+    }
+    h2 { margin: 28px 0 10px; font-size: 19px; font-weight: 700; color: var(--accent); }
+    p { margin: 10px 0; }
+    ul { margin: 8px 0 16px; padding-left: 20px; }
+    li { margin: 6px 0; }
+    .callout {
+      background: var(--accent-tint); border-left: 4px solid var(--accent);
+      padding: 14px 18px; border-radius: 0 8px 8px 0; margin: 18px 0; font-size: 14.5px;
+    }
+    footer {
+      text-align: center; font-size: 13px; color: var(--muted);
+      padding: 16px 24px 48px;
+    }
+    @media (max-width: 640px) { .card { padding: 24px 20px; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">⚡</span>
+        <span>SnapRun</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="#en" aria-current="page">English</a>
+        <a href="#ko">한국어</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article class="card" id="en">
+      <div class="header">
+        <h1>Privacy Policy — SnapRun</h1>
+        <div class="meta">
+          <span>Package: com.windyflow.snaprun</span>
+          <span>Developer: WindyFlow</span>
+          <span>Effective Date: 2026-12-08</span>
+        </div>
+      </div>
+
+      <p>
+        <strong>SnapRun</strong> (<code>com.windyflow.snaprun</code>) is a lightweight Android app search and launcher
+        utility developed by <strong>WindyFlow</strong>. We respect your privacy and built SnapRun so that all
+        installed-app indexing, search, and launch operations happen strictly on your device.
+      </p>
+
+      <div class="callout">
+        <strong>Core Privacy Commitment:</strong> SnapRun does <strong>not</strong> create user accounts and does
+        <strong>not</strong> upload, transmit, sell, or share your list of installed apps, search queries, favorites,
+        or app launch history to WindyFlow or any external server.
+      </div>
+
+      <h2>1. Installed Apps Access (<code>QUERY_ALL_PACKAGES</code>)</h2>
+      <p>
+        SnapRun requests the <code>QUERY_ALL_PACKAGES</code> permission solely to provide its core app-launcher
+        functionality: indexing launcher-visible apps installed on your device so you can search (including Korean
+        initial-consonant and phonetic matching), sort, pin favorites, hide apps, create home shortcuts, and launch
+        them instantaneously.
+      </p>
+      <ul>
+        <li>The list of installed apps is read locally via Android's <code>PackageManager</code> and cached only in the app's private on-device storage (<code>filesDir</code>) for fast startup.</li>
+        <li>Your installed app list is <strong>never</strong> transmitted over the network or shared with third parties, including advertising networks.</li>
+      </ul>
+
+      <h2>2. On-Device Local Storage</h2>
+      <p>
+        Your pinned favorites, recently launched apps, recent search terms, launch counts, hidden apps, sort order,
+        and theme settings are stored exclusively on your device using Android Jetpack DataStore. Uninstalling
+        SnapRun or clearing app data permanently deletes this local data.
+      </p>
+
+      <h2>3. Advertising (Google AdMob)</h2>
+      <p>
+        SnapRun displays a bottom adaptive banner ad powered by <strong>Google AdMob</strong> (Google Mobile Ads SDK)
+        to support ongoing development. Google AdMob may automatically collect and process certain device and usage
+        information—such as Advertising ID, IP address, coarse diagnostics, and ad interaction data—to serve and
+        measure ads in accordance with Google's privacy policies.
+      </p>
+      <ul>
+        <li>Learn how Google uses information from apps that use Google services: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google Privacy &amp; Terms</a>.</li>
+        <li>You can reset or opt out of personalized advertising anytime in your Android device settings (<em>Settings → Google → Ads</em>).</li>
+      </ul>
+
+      <h2>4. Other Permissions</h2>
+      <ul>
+        <li><code>REQUEST_DELETE_PACKAGES</code>: Allows you to initiate Android's standard system uninstall dialog directly from an app's action menu.</li>
+        <li><code>INTERNET</code> / <code>ACCESS_NETWORK_STATE</code> / <code>AD_ID</code>: Used solely by the Google Mobile Ads SDK to load banner advertisements.</li>
+      </ul>
+
+      <h2>5. Children's Privacy</h2>
+      <p>
+        SnapRun is a general-purpose utility app and is not directed to children under the age of 13. We do not
+        knowingly collect personal information from children.
+      </p>
+
+      <h2>6. Changes &amp; Contact</h2>
+      <p>
+        We may update this Privacy Policy if app features or legal requirements change. Updates will be published on
+        this page with a revised effective date.
+      </p>
+      <p>
+        <strong>Developer:</strong> WindyFlow<br />
+        <strong>Email:</strong> <a href="mailto:yusu.kang@gmail.com">yusu.kang@gmail.com</a>
+      </p>
+    </article>
+
+    <article class="card" id="ko">
+      <div class="header">
+        <h1>개인정보처리방침 — SnapRun</h1>
+        <div class="meta">
+          <span>패키지명: com.windyflow.snaprun</span>
+          <span>개발자: WindyFlow</span>
+          <span>시행일: 2026-12-08</span>
+        </div>
+      </div>
+
+      <p>
+        <strong>SnapRun</strong>(<code>com.windyflow.snaprun</code>)은 <strong>WindyFlow</strong>가 개발한 경량
+        Android 앱 검색 및 빠른 실행 런처입니다. 사용자의 개인정보를 존중하며, 설치된 앱 인덱싱·검색·실행 기능
+        전체가 오직 사용자 기기 내부에서만 처리되도록 설계했습니다.
+      </p>
+
+      <div class="callout">
+        <strong>핵심 원칙:</strong> SnapRun은 회원가입을 요구하지 않으며, 기기에 설치된 앱 목록·검색어·즐겨찾기·실행
+        기록을 개발자 서버나 외부 제3자에게 전송, 저장, 판매 또는 공유하지 않습니다.
+      </div>
+
+      <h2>1. 설치된 앱 목록 접근 (<code>QUERY_ALL_PACKAGES</code>)</h2>
+      <p>
+        SnapRun은 앱 런처의 핵심 기능(설치된 런처 앱 조회, 한글 초성·영문 발음 초성·별칭 실시간 검색, 정렬,
+        즐겨찾기, 숨김 관리, 홈 화면 바로가기 생성, 즉시 실행)을 제공하기 위해서만 <code>QUERY_ALL_PACKAGES</code>
+        권한을 사용합니다.
+      </p>
+      <ul>
+        <li>설치된 앱 목록은 Android <code>PackageManager</code>를 통해 기기 내부에서만 읽으며, 빠른 부팅을 위해 앱 전용 내부 저장소(<code>filesDir</code>)에만 캐싱합니다.</li>
+        <li>설치된 앱 목록은 광고 네트워크를 포함한 어떠한 외부 서버로도 전송되지 않습니다.</li>
+      </ul>
+
+      <h2>2. 기기 내 로컬 저장 정보</h2>
+      <p>
+        즐겨찾기 고정 앱, 최근 실행 앱, 최근 검색어, 실행 횟수, 숨긴 앱, 정렬 기준, 테마 및 강조 색상 설정은
+        Android Jetpack DataStore를 통해 사용자 기기 내부에만 저장됩니다. 앱을 삭제하거나 앱 데이터를 초기화하면
+        모든 로컬 데이터가 즉시 삭제됩니다.
+      </p>
+
+      <h2>3. 광고 서비스 (Google AdMob)</h2>
+      <p>
+        SnapRun은 지속적인 앱 유지·보수를 위해 화면 하단에 <strong>Google AdMob</strong>(Google Mobile Ads SDK)
+        적응형 배너 광고를 표시합니다. 광고 제공 및 성과 측정을 위해 Google AdMob SDK가 광고 ID, IP 주소,
+        기기 진단 정보 및 광고 상호작용 데이터를 수집·처리할 수 있습니다.
+      </p>
+      <ul>
+        <li>Google의 파트너 앱 데이터 처리 정책: <a href="https://policies.google.com/technologies/partner-sites?hl=ko" target="_blank" rel="noopener">Google 개인정보처리방침 및 약관</a></li>
+        <li>Android 기기 설정(<em>설정 → Google → 광고</em>)에서 언제든지 광고 ID를 재설정하거나 맞춤 광고를 거부할 수 있습니다.</li>
+      </ul>
+
+      <h2>4. 기타 권한 안내</h2>
+      <ul>
+        <li><code>REQUEST_DELETE_PACKAGES</code>: 앱 옵션 메뉴에서 Android 시스템의 표준 앱 제거 대화상자를 열기 위해 사용합니다.</li>
+        <li><code>INTERNET</code> / <code>ACCESS_NETWORK_STATE</code> / <code>AD_ID</code>: Google AdMob 배너 광고 로딩에만 사용됩니다.</li>
+      </ul>
+
+      <h2>5. 아동 개인정보 보호</h2>
+      <p>
+        SnapRun은 일반 유틸리티 앱으로 만 13세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 의도적으로
+        수집하지 않습니다.
+      </p>
+
+      <h2>6. 방침 변경 및 문의처</h2>
+      <p>
+        기능 변경 또는 법령 개정 시 본 페이지에 개정된 시행일과 함께 공지합니다.
+      </p>
+      <p>
+        <strong>개발자:</strong> WindyFlow<br />
+        <strong>이메일:</strong> <a href="mailto:yusu.kang@gmail.com">yusu.kang@gmail.com</a>
+      </p>
+    </article>
+  </main>
+
+  <footer>© 2026 WindyFlow · SnapRun (com.windyflow.snaprun)</footer>
+</body>
+</html>
